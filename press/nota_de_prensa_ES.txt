@@ -1,0 +1,45 @@
+PARA DIFUSIÓN INMEDIATA · enero de 2027
+
+scultore lanza b|s4 y m-v|s4, dos sintetizadores gratuitos para esculpir sonido en la TrimUI Brick y el M-VAVE FM-1
+
+Cuenca, Ecuador. scultore publicó b|s4 y m-v|s4, dos instrumentos gratuitos para esculpir sonido en aparatos de bolsillo. b|s4 funciona en las consolas portátiles TrimUI Brick Pro y Brick Hammer. m-v|s4 es un firmware alternativo para el sintetizador M-VAVE FM-1.
+
+Los dos siguen un flujo de trabajo inspirado en el Torso S-4. Cada una de sus cuatro pistas toma un material, samples o una voz de sintetizador, y lo pasa por una cadena de aparatos: GRANICHE (granular), FILTONATOR (filtro y resonador), DISXTURE (saturación y textura) y CUBYSM (reverb y delay).
+
+b|s4 · TrimUI Brick Pro, Brick Hammer
+- 4 pistas, cada una con su cadena de aparatos
+- reproductor de samples CD con cortes, y SYNTH con motores basados en Plaits y Beads de Mutable Instruments
+- moduladores para mover cualquier valor
+- escenas y modo TEMA (línea de tiempo), con pista de voz por CINTA
+- mezcla con master, ecualizador y limitador; entrada MIDI por USB
+- se ejecuta desde la microSD con el firmware de fábrica de TrimUI
+
+m-v|s4 · M-VAVE FM-1
+- 4 pistas: SYNTH (MACRO, basado en Braids, y ONDAS, basado en Beads), CD o PISTA
+- 16 PASOS y ACORDES con 6 escalas; 8 escenas; envolvente y 2 LFO por pista; 4 macros
+- master con ecualizador de 4 bandas y limitador
+- M-V|S4 Gestor, app complementaria para Mac: samples arrastrando, editor de cortes, proyectos, respaldos automáticos e instalación
+- el instalador hace un respaldo primero y nunca escribe la zona de arranque; el actualizador oficial de M-VAVE restaura el firmware de fábrica
+- por ahora, la primera instalación requiere una Mac
+
+Créditos
+Los motores de sintetizador y granular están adaptados del código abierto de Émilie Gillet / Mutable Instruments (licencia MIT). m-v|s4 parte de fm1-base (MPL-2.0); el cambio se publica con cada versión. scultore es un proyecto independiente, sin afiliación con TrimUI, M-VAVE, Torso Electronics ni Mutable Instruments.
+
+Precio y disponibilidad
+Descarga gratuita en itch.io, con aporte opcional.
+b|s4: https://scultore.itch.io/bs4
+m-v|s4: https://scultore.itch.io/mvs4
+Web: https://scultores4.com
+
+Video
+"A Glass and a Spoon Become Ambient Music" (m-v|s4 en el FM-1): https://youtu.be/Gr_6znEtpE4
+Más videos: https://www.youtube.com/@scultores4 · Instagram: https://www.instagram.com/scultores4/
+
+Sobre scultore
+scultore es el proyecto independiente de Blasco Moscoso, desde Cuenca, Ecuador: instrumentos para esculpir sonido en aparatos pequeños y accesibles.
+
+Contacto
+Blasco Moscoso · scultore
+scultore.ss4@gmail.com
+
+Kit de prensa (fotos, pantallas, logos): https://scultores4.com/press/

@@ -1,0 +1,45 @@
+FOR IMMEDIATE RELEASE · January 2027
+
+scultore releases b|s4 and m-v|s4, two free sculpting synthesizers for the TrimUI Brick and the M-VAVE FM-1
+
+Cuenca, Ecuador. scultore has released b|s4 and m-v|s4, two free instruments for sculpting sound on pocket hardware. b|s4 runs on the TrimUI Brick Pro and Brick Hammer handheld consoles. m-v|s4 is an alternative firmware for the M-VAVE FM-1 synthesizer.
+
+Both follow a workflow inspired by the Torso S-4. Each of the four tracks takes a material, samples or a synth voice, and runs it through a chain of devices: GRANICHE (granular), FILTONATOR (filter and resonator), DISXTURE (saturation and texture) and CUBYSM (reverb and delay).
+
+b|s4 · TrimUI Brick Pro, Brick Hammer
+- 4 tracks, each with its own device chain
+- CD sample player with slices, and a SYNTH with engines based on Mutable Instruments' Plaits and Beads
+- modulators to move any value
+- scenes and a SONG mode timeline, with a TAPE vocal track
+- mixer with master, EQ and limiter; MIDI input over USB
+- runs from the microSD on TrimUI's stock firmware
+
+m-v|s4 · M-VAVE FM-1
+- 4 tracks: SYNTH (MACRO, based on Braids, and ONDAS, based on Beads), CD or TRACK
+- 16 steps and CHORDS with 6 scales; 8 scenes; an envelope and 2 LFOs per track; 4 macros
+- master with a 4-band EQ and limiter
+- M-V|S4 Gestor, a companion app for the Mac: samples by drag and drop, a slice editor, projects, automatic backups and installs
+- the installer backs up first and never writes the boot area; M-VAVE's official updater restores the stock firmware
+- first installation currently requires a Mac
+
+Credits
+The synth and granular engines are adapted from the open-source code of Émilie Gillet / Mutable Instruments (MIT licence). m-v|s4 builds on fm1-base (MPL-2.0); the change is published with every version. scultore is an independent project, not affiliated with TrimUI, M-VAVE, Torso Electronics or Mutable Instruments.
+
+Price and availability
+Both are free downloads on itch.io, with an optional tip.
+b|s4: https://scultore.itch.io/bs4
+m-v|s4: https://scultore.itch.io/mvs4
+Website: https://scultores4.com
+
+Video
+"A Glass and a Spoon Become Ambient Music" (m-v|s4 on the FM-1): https://youtu.be/Gr_6znEtpE4
+More videos: https://www.youtube.com/@scultores4 · Instagram: https://www.instagram.com/scultores4/
+
+About scultore
+scultore is the independent project of Blasco Moscoso, based in Cuenca, Ecuador: instruments for sculpting sound on small, affordable devices.
+
+Contact
+Blasco Moscoso · scultore
+scultore.ss4@gmail.com
+
+Press kit (photos, screens, logos): https://scultores4.com/press/
