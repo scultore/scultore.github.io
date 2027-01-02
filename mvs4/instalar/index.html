@@ -67,6 +67,8 @@
   body { font-family: 'Space Mono', ui-monospace, monospace; font-size: 15px; }
   h1, h2 { font-family: 'Orbit', 'Space Mono', monospace; font-weight: 400; letter-spacing: .02em; }
   .marca { font-family: 'Orbit', 'Space Mono', monospace; color: var(--dim); letter-spacing: .14em; font-size: 13px; margin: 0 0 8px; }
+  .btnlink { display: inline-block; background: var(--accent); color: var(--on-accent); padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 700; margin: 6px 8px 0 0; }
+  .btnlink.alt { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 6px 14px; }
 </style>
 </head>
 <body>
@@ -88,6 +90,9 @@
   <progress id="bar" max="100" value="0"></progress>
   <p id="status" role="status"></p>
   <p id="alert" role="alert"></p>
+  <div id="apoyo" class="backup" hidden><p><strong data-t="apoyoh">Enjoying m-v|s4?</strong> <span data-t="apoyo"></span></p>
+    <p><a class="btnlink" href="https://ko-fi.com/scultore" target="_blank" rel="noopener" data-t="apoyokofi">Support on Ko-fi</a>
+    <a class="btnlink alt" href="https://scultore.itch.io/mvs4" target="_blank" rel="noopener" data-t="apoyoitch">Tip on itch.io</a></p></div>
   <pre id="log"></pre>
   <div id="portpick" hidden>
     <h2 data-t="pickh">Is the FM-1 under another name?</h2>
@@ -135,6 +140,7 @@
   </form>
 </dialog>
 <footer>
+  <p class="small"><span data-t="apoyopie">m-v|s4 is free. If it's useful to you, you can support it on</span> <a href="https://ko-fi.com/scultore" target="_blank" rel="noopener">Ko-fi</a> · <a href="https://scultore.itch.io/mvs4" target="_blank" rel="noopener">itch.io</a></p>
   <p class="small">m-v|s4 is built on fm1-base and felucca-bsp, from Felucca by Leo Kuroshita (@kurogedelic), <a href="https://hugelton.com" target="_blank" rel="noopener">Hügelton Instruments<span class="sr" data-t="newtab"> (opens in a new tab)</span></a>. m-v|s4 by scultore (scultores4.com); engines adapted from Mutable Instruments' open-source code by Émilie Gillet (MIT). This installer page is fm1-base's (MPL-2.0), changed by scultore; its source is this page.<br>
     Fonts: Barlow Semi Condensed (SIL OFL 1.1). M-VAVE and FM-1 are trademarks of their respective owners.<br>
     <span data-t="license"></span> <a href="https://scultore.itch.io/mvs4" target="_blank" rel="noopener">scultore.itch.io/mvs4<span class="sr" data-t="newtab"> (opens in a new tab)</span></a></p>
@@ -1348,6 +1354,10 @@ const TEXT = {
     smpbtn: "Mandar los samples de fábrica", smph: "Samples de fábrica",
     smpwhy: "Si tu m-v|s4 quedó sin samples (o los quitaste todos), este botón le manda los de fábrica. Si ya tiene samples, no cambia nada.",
     smpnot: "Ese FM-1 no tiene m-v|s4.",
+    apoyoh: "¿Te gusta m-v|s4?",
+    apoyo: "m-v|s4 es gratis y lo hace una sola persona en Cuenca, Ecuador. Si te sirve, un aporte ayuda a seguir: nuevas versiones, el Gestor para Windows y soundpacks.",
+    apoyokofi: "Apoyar en Ko-fi", apoyoitch: "Aporte en itch.io",
+    apoyopie: "m-v|s4 es gratis. Si te sirve, puedes apoyarlo en",
   },
   en: {
     intro: "Connect the FM-1 by USB, then press Install. It works in Chrome or Edge (Windows, Linux or Mac); the browser asks once to allow MIDI: allow it.",
@@ -1425,6 +1435,10 @@ const TEXT = {
     smpbtn: "Send the factory samples", smph: "Factory samples",
     smpwhy: "If your m-v|s4 has no samples (or you removed them all), this button sends the factory ones. If it already has samples, nothing changes.",
     smpnot: "That FM-1 doesn't have m-v|s4.",
+    apoyoh: "Enjoying m-v|s4?",
+    apoyo: "m-v|s4 is free and made by one person in Cuenca, Ecuador. If it's useful to you, a tip helps keep it going: new versions, the Gestor for Windows, and soundpacks.",
+    apoyokofi: "Support on Ko-fi", apoyoitch: "Tip on itch.io",
+    apoyopie: "m-v|s4 is free. If it's useful to you, you can support it on",
   },
 };
 let lang = /^es\b/i.test(navigator.language || "") ? "es" : "en";   /* scultore: el idioma del navegador */
@@ -1502,7 +1516,7 @@ async function samplesDeFabrica(midi, ui, tras) {
   } finally { c.close(); }
 }
 const APP = ({
-  after: async (midi, ui) => samplesDeFabrica(midi, ui, true),
+  after: async (midi, ui) => { await samplesDeFabrica(midi, ui, true); $("apoyo").hidden = false; },   /* scultore: el apoyo, al terminar bien */
 });
 const appUi = {
   say: (txt) => say(txt), log: (txt) => log(txt),
